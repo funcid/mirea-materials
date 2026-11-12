@@ -16,7 +16,8 @@ Gradle-монорепозиторий практикума Java (Java 21).
 | `04-interfaces-exceptions` | Интерфейсы. Исключения. Отладка |
 | `05-collections` | Коллекции |
 | `06-io-concurrency` | Ввод-вывод. Многопоточность |
-| `07-jdbc-orm` | Базы данных. ORM |
+| `07-jdbc-orm` | JDBC + PostgreSQL + SQL injection |
+| `07b-hibernate-repository` | Hibernate Repository: DISTINCT / ORDER BY / LIMIT в SQL |
 | `08-build-javafx` | Сборка. JavaFX |
 | `09-spring` | Spring Framework |
 | `10-rest` | RESTful API |

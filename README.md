@@ -20,6 +20,6 @@ Gradle-монорепозиторий практикума Java (Java 21).
 | `07b-hibernate-repository` | Hibernate Repository: DISTINCT / ORDER BY / LIMIT в SQL |
 | `08-build-javafx` | Сборка. JavaFX |
 | `09-spring` | Spring Framework |
-| `10-rest` | RESTful API |
+| `10-rest` | Spring Boot: REST + JPA + PostgreSQL (практика) |
 | `11-thymeleaf` | Thymeleaf |
 | `12-testing-javadoc` | Тестирование. Javadoc |

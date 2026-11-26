@@ -25,6 +25,6 @@
 | `07b-hibernate-repository` | Hibernate / Spring Data: тот же UseCase, фильтры и топ — SQL в `@Query` |
 | `08-build-javafx` | Сборка. JavaFX |
 | `09-spring` | Spring Framework |
-| `10-rest` | RESTful API |
+| `10-rest` | Spring Boot: REST + JPA + PostgreSQL (практика, ТЗ в README) |
 | `11-thymeleaf` | Thymeleaf |
 | `12-testing-javadoc` | Тестирование. Javadoc |
